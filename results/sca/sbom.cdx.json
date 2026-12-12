@@ -1,0 +1,205 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-12T13:47:43+03:00",
+    "component": {
+      "type": "application",
+      "name": "3FA",
+      "bom-ref": "3FA"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "Qt Base",
+      "name": "Qt Base",
+      "version": "6.9.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2fe88b8c0f9b5a02ff4081bff3610fd7ceff98d00c554156bde8ed767174eed6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "spdx:LGPL-3.0-only WITH Qt-GPL-exception-1.0 AND AFL-2.1 AND Apache-2.0 AND BSL-1.0 AND CC0-1.0 AND BSD-3-Clause AND CC-BY-4.0 AND GFDL-1.3-no-invariants-only AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only AND custom"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://packages.msys2.org/package/mingw-w64-ucrt-x86_64-qt6-base"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "OpenCV",
+      "name": "OpenCV",
+      "version": "4.12.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "962f839a5cfeb4c967cce68f3025fd5ecd3b22a407006aee485d8389cfbdcb61"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "spdx:Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://packages.msys2.org/package/mingw-w64-ucrt-x86_64-opencv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "OpenSSL",
+      "name": "OpenSSL",
+      "version": "3.5.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "379610aef7332d2611810143ae1f4464e0e2f9e6e56076c4722d4e8b1c3afd57"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "spdx:Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://packages.msys2.org/package/mingw-w64-ucrt-x86_64-openssl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SQLite",
+      "name": "SQLite",
+      "version": "3.50.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0cdde33a3416d6233854f56e6452c6265d793462c81b07b23f574f74470cde43"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "PublicDomain"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://packages.msys2.org/package/mingw-w64-ucrt-x86_64-sqlite3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "zlib",
+      "name": "zlib",
+      "version": "1.3.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1dc85208162ee57fe97e892bb5160fe9588903992995f90adc3a3a358dac6fc6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "spdx:Zlib"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://packages.msys2.org/package/mingw-w64-ucrt-x86_64-zlib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "NTL",
+      "name": "NTL",
+      "version": "11.6.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9831a2545a43b66185b7cb42f9319d6982a1c53828d9136538ba9f4e5aba174f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://libntl.org/download.html"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "3FA",
+      "dependsOn": [
+        "Qt Base",
+        "OpenCV",
+        "OpenSSL",
+        "NTL"
+      ]
+    },
+    {
+      "ref": "Qt Base",
+      "dependsOn": [
+        "SQLite",
+        "zlib"
+      ]
+    },
+    {
+      "ref": "OpenCV",
+      "dependsOn": [
+        "zlib"
+      ]
+    },
+    {
+      "ref": "OpenSSL",
+      "dependsOn": []
+    },
+    {
+      "ref": "SQLite",
+      "dependsOn": []
+    },
+    {
+      "ref": "zlib",
+      "dependsOn": []
+    },
+    {
+      "ref": "NTL",
+      "dependsOn": []
+    }
+  ]
+}
