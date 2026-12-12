@@ -1,0 +1,24 @@
+PASS Kuznechik UTF-8 round trip
+PASS Kuznechik binary round trip
+PASS Kuznechik generated key length
+PASS Kuznechik empty value round trip
+PASS Kuznechik RFC 7801 aligned block encryption
+PASS Kuznechik 1-byte round trip and ciphertext length
+PASS Kuznechik 15-byte round trip and ciphertext length
+PASS Kuznechik 16-byte round trip and ciphertext length
+PASS Kuznechik 17-byte round trip and ciphertext length
+PASS Kuznechik 31-byte round trip and ciphertext length
+PASS Kuznechik 32-byte round trip and ciphertext length
+PASS Kuznechik 33-byte round trip and ciphertext length
+PASS HEX compact and lowercase
+PASS HEX spaces and prefixed bytes
+PASS HEX colon and hyphen separators
+FAIL HEX invalid letter is rejected
+FAIL HEX incomplete byte is rejected
+FAIL HEX encryption rejects a typo
+PASS Stribog 256/512 output lengths
+PASS Stribog deterministic repeat
+PASS Stribog changed message
+PASS Stribog RFC 6986 M1 byte order, 256
+PASS Stribog RFC 6986 M1 byte order, 512
+TOTAL 20/23 passed
