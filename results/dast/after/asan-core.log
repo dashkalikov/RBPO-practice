@@ -1,0 +1,6 @@
+MSVC toolset 14.52.37025; /fsanitize=address
+DLL Name: clang_rt.asan_dynamic-x86_64.dll
+PASS Kuznechik block encrypt
+PASS Kuznechik block decrypt
+PASS Stribog RFC 6986 hash
+Process exit 0

@@ -1,0 +1,25 @@
+GCOV 15.2.0
+File 'source/3FA/src/kuznechikencryption.cpp'
+Lines executed:68.18% of 154
+Branches executed:62.02% of 258
+Taken at least once:39.53% of 258
+Calls executed:55.17% of 116
+
+File 'source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp'
+Lines executed:96.58% of 146
+Branches executed:95.56% of 90
+Taken at least once:78.89% of 90
+Calls executed:98.00% of 50
+
+File 'source/3FA/algorithms/Stribog/standard/stribog.cpp'
+Lines executed:100.00% of 100
+Branches executed:100.00% of 22
+Taken at least once:100.00% of 22
+Calls executed:100.00% of 29
+
+File 'source/3FA/algorithms/Stribog/striboghash.cpp'
+Lines executed:100.00% of 8
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+Calls executed:100.00% of 4
+
