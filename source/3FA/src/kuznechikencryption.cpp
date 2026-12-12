@@ -2,6 +2,27 @@
 #include <QDebug>
 #include <QRandomGenerator>
 #include <algorithm>
+#include <cstddef>
+#include <limits>
+
+namespace {
+constexpr qsizetype BlockBytes = 16;
+constexpr auto MaxBlockCount = static_cast<std::size_t>(
+    std::numeric_limits<qsizetype>::max() / BlockBytes);
+
+constexpr qsizetype blockByteCount(std::size_t blocks)
+{
+    if (blocks > MaxBlockCount) {
+        return -1;
+    }
+    return static_cast<qsizetype>(blocks) * BlockBytes;
+}
+
+static_assert(blockByteCount(0) == 0);
+static_assert(blockByteCount(1) == BlockBytes);
+static_assert(blockByteCount(MaxBlockCount) == std::numeric_limits<qsizetype>::max() / BlockBytes * BlockBytes);
+static_assert(blockByteCount(MaxBlockCount + 1) == -1);
+}
 
 KuznechikEncryption::KuznechikEncryption()
 {
@@ -43,7 +64,7 @@ std::vector<Block128> KuznechikEncryption::dataToBlocks(const QByteArray &data)
     std::vector<Block128> blocks;
     QByteArray padded = padData(data);
     
-    for (int i = 0; i < padded.size(); i += 16) {
+    for (qsizetype i = 0; i < padded.size(); i += BlockBytes) {
         Block128 block;
         for (int j = 0; j < 16; j++) {
             if (i + j < padded.size()) {
@@ -61,7 +82,11 @@ std::vector<Block128> KuznechikEncryption::dataToBlocks(const QByteArray &data)
 QByteArray KuznechikEncryption::blocksToData(const std::vector<Block128> &blocks)
 {
     QByteArray data;
-    data.reserve(blocks.size() * 16);
+    const qsizetype byteCount = blockByteCount(blocks.size());
+    if (byteCount < 0) {
+        return {};
+    }
+    data.reserve(byteCount);
     
     for (const Block128 &block : blocks) {
         unsigned char bytes[16];
@@ -137,7 +162,7 @@ QByteArray KuznechikEncryption::encrypt(const QByteArray &data, const QByteArray
     std::vector<Block128> blocks;
     
     // Разбиваем на блоки по 16 байт
-    for (int i = 0; i < padded.size(); i += 16) {
+    for (qsizetype i = 0; i < padded.size(); i += BlockBytes) {
         Block128 block;
         for (int j = 0; j < 16; j++) {
             block.set_byte(j, static_cast<unsigned char>(padded[i + j] & 0xFF));
@@ -152,7 +177,11 @@ QByteArray KuznechikEncryption::encrypt(const QByteArray &data, const QByteArray
     
     // Преобразуем зашифрованные блоки обратно в QByteArray (с паддингом)
     QByteArray result;
-    result.reserve(blocks.size() * 16);
+    const qsizetype byteCount = blockByteCount(blocks.size());
+    if (byteCount < 0) {
+        return {};
+    }
+    result.reserve(byteCount);
     for (const Block128 &block : blocks) {
         unsigned char bytes[16];
         block.get_all_bytes(bytes);
@@ -181,7 +210,7 @@ QByteArray KuznechikEncryption::decrypt(const QByteArray &encryptedData, const Q
     }
     
     std::vector<Block128> blocks;
-    for (int i = 0; i < encryptedData.size(); i += 16) {
+    for (qsizetype i = 0; i < encryptedData.size(); i += BlockBytes) {
         Block128 block;
         for (int j = 0; j < 16; j++) {
             block.set_byte(j, static_cast<unsigned char>(encryptedData[i + j] & 0xFF));
@@ -195,7 +224,11 @@ QByteArray KuznechikEncryption::decrypt(const QByteArray &encryptedData, const Q
     
     // Преобразуем расшифрованные блоки обратно в QByteArray и убираем паддинг
     QByteArray data;
-    data.reserve(blocks.size() * 16);
+    const qsizetype byteCount = blockByteCount(blocks.size());
+    if (byteCount < 0) {
+        return {};
+    }
+    data.reserve(byteCount);
     for (const Block128 &block : blocks) {
         unsigned char bytes[16];
         block.get_all_bytes(bytes);
