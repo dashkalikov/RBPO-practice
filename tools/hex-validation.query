@@ -1,0 +1,1 @@
+match functionDecl(hasName("KuznechikEncryption::fromHex"), hasDescendant(callExpr(callee(functionDecl(hasName("QByteArray::fromHex"))))), unless(hasDescendant(callExpr(callee(functionDecl(hasName("std::all_of"))))))).bind("conversion-without-character-check")

@@ -1,0 +1,60 @@
+
+Match #1:
+
+source\3FA\src\kuznechikencryption.cpp:244:1: note: "conversion-without-character-check" binds here
+  244 | QByteArray KuznechikEncryption::fromHex(const QString &hexString)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  245 | {
+      | ~
+  246 |     QString cleaned = hexString.trimmed();
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  247 |     
+  248 |     // Удаляем все пробелы, дефисы и двоеточия
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  249 |     cleaned.remove(QChar(' '));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  250 |     cleaned.remove(QChar('-'));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  251 |     cleaned.remove(QChar(':'));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  252 |     
+  253 |     // Удаляем префиксы 0x и 0X (для поддержки формата 0x11 0x22)
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  254 |     cleaned.replace("0x", "", Qt::CaseInsensitive);
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  255 |     cleaned.replace("0X", "", Qt::CaseInsensitive);
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  256 |     
+  257 |     return QByteArray::fromHex(cleaned.toLatin1());
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  258 | }
+      | ~
+source\3FA\src\kuznechikencryption.cpp:244:1: note: "root" binds here
+  244 | QByteArray KuznechikEncryption::fromHex(const QString &hexString)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  245 | {
+      | ~
+  246 |     QString cleaned = hexString.trimmed();
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  247 |     
+  248 |     // Удаляем все пробелы, дефисы и двоеточия
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  249 |     cleaned.remove(QChar(' '));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  250 |     cleaned.remove(QChar('-'));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  251 |     cleaned.remove(QChar(':'));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  252 |     
+  253 |     // Удаляем префиксы 0x и 0X (для поддержки формата 0x11 0x22)
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  254 |     cleaned.replace("0x", "", Qt::CaseInsensitive);
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  255 |     cleaned.replace("0X", "", Qt::CaseInsensitive);
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  256 |     
+  257 |     return QByteArray::fromHex(cleaned.toLatin1());
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  258 | }
+      | ~
+1 match.

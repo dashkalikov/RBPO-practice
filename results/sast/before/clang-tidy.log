@@ -1,0 +1,126 @@
+[1/8] Processing file source\3FA\src\kuznechikencryption.cpp.
+100 warnings generated.
+[2/8] Processing file source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp.
+112 warnings generated.
+[3/8] Processing file source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants_data.cpp.
+114 warnings generated.
+[4/8] Processing file source\3FA\algorithms\Stribog\striboghash.cpp.
+152 warnings generated.
+[5/8] Processing file source\3FA\algorithms\Stribog\standard\stribog.cpp.
+162 warnings generated.
+[6/8] Processing file source\3FA\algorithms\RSA-32768\RSACrypto.cpp.
+375 warnings generated.
+[7/8] Processing file source\3FA\algorithms\RSA-32768\RSAKeyManager.cpp.
+500 warnings generated.
+[8/8] Processing file source\3FA\algorithms\RSA-32768\PrimeFileManager.cpp.
+572 warnings generated.
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:22:9: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   22 |         bytes[i] = 0;
+      |         ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:30:9: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   30 |         bytes[i] ^= other.bytes[i];
+      |         ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:30:21: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   30 |         bytes[i] ^= other.bytes[i];
+      |                     ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:36:12: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   36 |     return bytes[index];
+      |            ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:41:5: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   41 |     bytes[index] = value;
+      |     ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:48:19: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   48 |         dest[i] = bytes[i];
+      |                   ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:56:9: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   56 |         bytes[i] = src[i];
+      |         ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:168:46: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  168 |         a_15 ^= gf256_mul(block.get_byte(i), kuz_lvec[i]);
+      |                                              ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:191:27: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  191 |         block.set_byte(i, s_box[block.get_byte(i)]);
+      |                           ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:214:27: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  214 |         block.set_byte(i, inverse_s_box[block.get_byte(i)]);
+      |                           ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:225:45: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  225 |         acc ^= gf256_mul(block.get_byte(i), kuz_lvec[i]);
+      |                                             ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp:289:26: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  289 |             Block128 C = constants[const_index];
+      |                          ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants_data.cpp:117:9: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  117 |         inverse_s_box[s_box[i]] = i;
+      |         ^
+source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants_data.cpp:117:23: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  117 |         inverse_s_box[s_box[i]] = i;
+      |                       ^
+source\3FA\algorithms\RSA-32768\RSACrypto.cpp:31:40: warning: narrowing conversion from 'size_type' (aka 'unsigned long long') to signed type 'long' is implementation-defined [bugprone-narrowing-conversions]
+   31 |     BytesFromZZ(bytes.data(), integer, bytes.size());
+      |                                        ^
+source\3FA\algorithms\RSA-32768\RSACrypto.cpp:315:52: warning: narrowing conversion from 'size_t' (aka 'unsigned long long') to signed type 'long' is implementation-defined [bugprone-narrowing-conversions]
+  315 |             BytesFromZZ(paddedBytes.data(), ntl_m, blockSize);
+      |                                                    ^
+source\3FA\algorithms\RSA-32768\RSACrypto.cpp:423:48: warning: narrowing conversion from 'size_t' (aka 'unsigned long long') to signed type 'long' is implementation-defined [bugprone-narrowing-conversions]
+  423 |         BytesFromZZ(paddedBytes.data(), ntl_m, blockSize);
+      |                                                ^
+source\3FA\algorithms\RSA-32768\RSACrypto.cpp:1102:20: warning: narrowing conversion from 'size_t' (aka 'unsigned long long') to signed type 'int' is implementation-defined [bugprone-narrowing-conversions]
+ 1102 |             return k;
+      |                    ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:77:20: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   77 |         state[i] = stribog::SUBSTITUTION_PI[current_byte];
+      |                    ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:113:47: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  113 |                     uint64_t matrix_element = stribog::LINEAR_TRANSFORMATION_MATRIX_A[matrix_index];
+      |                                               ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:144:32: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  144 |         int32_t source_index = stribog::TAU_PERMUTATION[i];
+      |                                ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:146:9: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  146 |         t[i] = source_byte;
+      |         ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:163:19: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  163 |     AddXor512(K, &stribog::ITERATION_CONSTANTS[i], K);
+      |                   ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:281:29: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long long') to signed type 'int32_t' (aka 'int') is implementation-defined [bugprone-narrowing-conversions]
+  281 |     int32_t data_position = 63 - len/8 + ((len & 0x7) == 0);
+      |                             ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:282:29: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long long') to signed type 'int32_t' (aka 'int') is implementation-defined [bugprone-narrowing-conversions]
+  282 |     int32_t bytes_to_copy = len/8 + 1 - ((len & 0x7) == 0);
+      |                             ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:285:29: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long long') to signed type 'int32_t' (aka 'int') is implementation-defined [bugprone-narrowing-conversions]
+  285 |     int32_t byte_position = 63 - len/8;
+      |                             ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:286:28: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long long') to signed type 'int32_t' (aka 'int') is implementation-defined [bugprone-narrowing-conversions]
+  286 |     int32_t bit_position = len & 0x7;
+      |                            ^
+source\3FA\algorithms\Stribog\standard\stribog.cpp:288:5: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  288 |     m[byte_position] |= bit_mask;
+      |     ^
+source\3FA\src\kuznechikencryption.cpp:63:18: warning: narrowing conversion from 'size_type' (aka 'unsigned long long') to signed type 'qsizetype' (aka 'long long') is implementation-defined [bugprone-narrowing-conversions]
+   63 |     data.reserve(blocks.size() * 16);
+      |                  ^
+source\3FA\src\kuznechikencryption.cpp:69:43: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+   69 |             data.append(static_cast<char>(bytes[i]));
+      |                                           ^
+source\3FA\src\kuznechikencryption.cpp:79:23: warning: narrowing conversion from 'qsizetype' (aka 'long long') to signed type 'int' is implementation-defined [bugprone-narrowing-conversions]
+   79 |     int paddingSize = 16 - (data.size() % 16);
+      |                       ^
+source\3FA\src\kuznechikencryption.cpp:110:18: warning: narrowing conversion from 'qsizetype' (aka 'long long') to signed type 'int' is implementation-defined [bugprone-narrowing-conversions]
+  110 |     for (int i = data.size() - paddingSize; i < data.size(); i++) {
+      |                  ^
+source\3FA\src\kuznechikencryption.cpp:154:20: warning: narrowing conversion from 'size_type' (aka 'unsigned long long') to signed type 'qsizetype' (aka 'long long') is implementation-defined [bugprone-narrowing-conversions]
+  154 |     result.reserve(blocks.size() * 16);
+      |                    ^
+source\3FA\src\kuznechikencryption.cpp:159:45: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  159 |             result.append(static_cast<char>(bytes[i]));
+      |                                             ^
+source\3FA\src\kuznechikencryption.cpp:197:18: warning: narrowing conversion from 'size_type' (aka 'unsigned long long') to signed type 'qsizetype' (aka 'long long') is implementation-defined [bugprone-narrowing-conversions]
+  197 |     data.reserve(blocks.size() * 16);
+      |                  ^
+source\3FA\src\kuznechikencryption.cpp:202:43: warning: do not use array subscript when the index is not an integer constant expression [cppcoreguidelines-pro-bounds-constant-array-index]
+  202 |             data.append(static_cast<char>(bytes[i]));
+      |                                           ^
+Suppressed 536 warnings (277 in non-user code, 259 with check filters).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

@@ -1,0 +1,292 @@
+---
+MainSourceFile:  'source\3FA\src\kuznechikencryption.cpp'
+Diagnostics:
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      1029
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      1150
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      1162
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      1251
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      1331
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      1473
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      1597
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      4663
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      5076
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      5784
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      6074
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants.cpp'
+      FileOffset:      7612
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants_data.cpp'
+      FileOffset:      7991
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Kuznechik\src\constants\kuznechik_constants_data.cpp'
+      FileOffset:      8005
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''size_type'' (aka ''unsigned long long'') to signed type ''long'' is implementation-defined'
+      FilePath:        'source\3FA\algorithms\RSA-32768\RSACrypto.cpp'
+      FileOffset:      685
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''size_t'' (aka ''unsigned long long'') to signed type ''long'' is implementation-defined'
+      FilePath:        'source\3FA\algorithms\RSA-32768\RSACrypto.cpp'
+      FileOffset:      13290
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''size_t'' (aka ''unsigned long long'') to signed type ''long'' is implementation-defined'
+      FilePath:        'source\3FA\algorithms\RSA-32768\RSACrypto.cpp'
+      FileOffset:      18329
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''size_t'' (aka ''unsigned long long'') to signed type ''int'' is implementation-defined'
+      FilePath:        'source\3FA\algorithms\RSA-32768\RSACrypto.cpp'
+      FileOffset:      43030
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      3789
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      5175
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      6363
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      6451
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      7293
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''uint64_t'' (aka ''unsigned long long'') to signed type ''int32_t'' (aka ''int'') is implementation-defined'
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      12767
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''uint64_t'' (aka ''unsigned long long'') to signed type ''int32_t'' (aka ''int'') is implementation-defined'
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      12828
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''uint64_t'' (aka ''unsigned long long'') to signed type ''int32_t'' (aka ''int'') is implementation-defined'
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      12944
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''uint64_t'' (aka ''unsigned long long'') to signed type ''int32_t'' (aka ''int'') is implementation-defined'
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      12983
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\algorithms\Stribog\standard\stribog.cpp'
+      FileOffset:      13040
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''size_type'' (aka ''unsigned long long'') to signed type ''qsizetype'' (aka ''long long'') is implementation-defined'
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      1685
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      1904
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''qsizetype'' (aka ''long long'') to signed type ''int'' is implementation-defined'
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      2086
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''qsizetype'' (aka ''long long'') to signed type ''int'' is implementation-defined'
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      3005
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''size_type'' (aka ''unsigned long long'') to signed type ''qsizetype'' (aka ''long long'') is implementation-defined'
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      4393
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      4609
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  bugprone-narrowing-conversions
+    DiagnosticMessage:
+      Message:         'narrowing conversion from ''size_type'' (aka ''unsigned long long'') to signed type ''qsizetype'' (aka ''long long'') is implementation-defined'
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      5875
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+  - DiagnosticName:  cppcoreguidelines-pro-bounds-constant-array-index
+    DiagnosticMessage:
+      Message:         do not use array subscript when the index is not an integer constant expression
+      FilePath:        'source\3FA\src\kuznechikencryption.cpp'
+      FileOffset:      6089
+      Replacements:    []
+    Level:           Warning
+    BuildDirectory:  'C:\Users\Denis\Documents\Pikov'
+...
