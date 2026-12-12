@@ -1,0 +1,10 @@
+LLVM (http://llvm.org/):
+  LLVM version 18.1.8
+  Optimized build.
+LLVM (http://llvm.org/):
+  LLVM version 18.1.8
+  Optimized build.
+Translation units: src/kuznechikencryption.cpp, algorithms/Kuznechik/src/constants/kuznechik_constants.cpp, algorithms/Kuznechik/src/constants/kuznechik_constants_data.cpp, algorithms/Stribog/striboghash.cpp, algorithms/Stribog/standard/stribog.cpp, algorithms/RSA-32768/RSACrypto.cpp, algorithms/RSA-32768/RSAKeyManager.cpp, algorithms/RSA-32768/PrimeFileManager.cpp
+Checks: -*,clang-analyzer-*,bugprone-narrowing-conversions,cppcoreguidelines-pro-bounds-constant-array-index
+Compiler settings: -std=c++17 --target=x86_64-w64-windows-gnu --sysroot=C:/msys64/ucrt64 -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem <NTL_INCLUDE> -Isource\3FA/src -Isource\3FA/algorithms/Kuznechik/include/constants -Isource\3FA/algorithms/Stribog -Isource\3FA/algorithms/Stribog/standard -DOPENSSL_FOUND
+Config: {}

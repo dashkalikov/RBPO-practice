@@ -1,0 +1,7 @@
+﻿Файл	До	После
+source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	12	12
+source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants_data.cpp	2	2
+source/3FA/algorithms/RSA-32768/RSACrypto.cpp	4	4
+source/3FA/algorithms/Stribog/standard/stribog.cpp	10	10
+source/3FA/src/kuznechikencryption.cpp	8	4
+Итого	36	32

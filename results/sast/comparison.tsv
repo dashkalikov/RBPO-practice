@@ -1,0 +1,38 @@
+﻿ID	Инструмент	Правило	Файл	Строка до	Столбец до	Строка после	Столбец после	Результат
+E01	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	22	9	22	9	Сохранено
+E02	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	30	9	30	9	Сохранено
+E03	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	30	21	30	21	Сохранено
+E04	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	36	12	36	12	Сохранено
+E05	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	41	5	41	5	Сохранено
+E06	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	48	19	48	19	Сохранено
+E07	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	56	9	56	9	Сохранено
+E08	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	168	46	168	46	Сохранено
+E09	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	191	27	191	27	Сохранено
+E10	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	214	27	214	27	Сохранено
+E11	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	225	45	225	45	Сохранено
+E12	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants.cpp	289	26	289	26	Сохранено
+E13	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants_data.cpp	117	9	117	9	Сохранено
+E14	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Kuznechik/src/constants/kuznechik_constants_data.cpp	117	23	117	23	Сохранено
+E15	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/RSA-32768/RSACrypto.cpp	31	40	31	40	Сохранено
+E16	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/RSA-32768/RSACrypto.cpp	315	52	315	52	Сохранено
+E17	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/RSA-32768/RSACrypto.cpp	423	48	423	48	Сохранено
+E18	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/RSA-32768/RSACrypto.cpp	1102	20	1102	20	Сохранено
+E19	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Stribog/standard/stribog.cpp	77	20	77	20	Сохранено
+E20	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Stribog/standard/stribog.cpp	113	47	113	47	Сохранено
+E21	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Stribog/standard/stribog.cpp	144	32	144	32	Сохранено
+E22	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Stribog/standard/stribog.cpp	146	9	146	9	Сохранено
+E23	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Stribog/standard/stribog.cpp	163	19	163	19	Сохранено
+E24	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/Stribog/standard/stribog.cpp	281	29	281	29	Сохранено
+E25	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/Stribog/standard/stribog.cpp	282	29	282	29	Сохранено
+E26	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/Stribog/standard/stribog.cpp	285	29	285	29	Сохранено
+E27	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/algorithms/Stribog/standard/stribog.cpp	286	28	286	28	Сохранено
+E28	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/algorithms/Stribog/standard/stribog.cpp	288	5	288	5	Сохранено
+E29	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/src/kuznechikencryption.cpp	63	18			Устранено
+E30	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/src/kuznechikencryption.cpp	69	43	95	43	Сохранено
+E31	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/src/kuznechikencryption.cpp	79	23	105	23	Сохранено
+E32	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/src/kuznechikencryption.cpp	110	18			Устранено
+E33	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/src/kuznechikencryption.cpp	154	20			Устранено
+E34	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/src/kuznechikencryption.cpp	159	45	189	45	Сохранено
+E35	Clang-Tidy	bugprone-narrowing-conversions	source/3FA/src/kuznechikencryption.cpp	197	18			Устранено
+E36	Clang-Tidy	cppcoreguidelines-pro-bounds-constant-array-index	source/3FA/src/kuznechikencryption.cpp	202	43	236	43	Сохранено
+Q01	Clang-Query	conversion-without-character-check	source/3FA/src/kuznechikencryption.cpp	244	1			Устранено
