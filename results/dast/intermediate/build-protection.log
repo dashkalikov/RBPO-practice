@@ -1,0 +1,8 @@
+GCC 15.2.0
+Flags: -fstack-protector-strong -D_FORTIFY_SOURCE=2
+[121](sec  3)(fl 0x00)(ty    0)(scl   3) (nx 1) 0x00000000000016c0 .rdata$.refptr.__stack_chk_guard
+[1320](sec  1)(fl 0x00)(ty   20)(scl   2) (nx 1) 0x0000000000005d10 __stack_chk_fail
+[2272](sec  7)(fl 0x00)(ty    0)(scl   2) (nx 0) 0x0000000000000290 __stack_chk_guard
+[2315](sec  3)(fl 0x00)(ty    0)(scl   2) (nx 0) 0x00000000000016c0 .refptr.__stack_chk_guard
+#define _FORTIFY_SOURCE 2
+#define __MINGW_FORTIFY_LEVEL 2

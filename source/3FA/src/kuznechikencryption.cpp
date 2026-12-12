@@ -1,6 +1,7 @@
 #include "kuznechikencryption.h"
 #include <QDebug>
 #include <QRandomGenerator>
+#include <algorithm>
 
 KuznechikEncryption::KuznechikEncryption()
 {
@@ -107,7 +108,7 @@ QByteArray KuznechikEncryption::unpadData(const QByteArray &data)
     
     // Проверяем, что все байты паддинга одинаковы
     bool validPadding = true;
-    for (int i = data.size() - paddingSize; i < data.size(); i++) {
+    for (qsizetype i = data.size() - paddingSize; i < data.size(); ++i) {
         if (static_cast<unsigned char>(data[i]) != paddingSize) {
             validPadding = false;
             break;
@@ -254,7 +255,15 @@ QByteArray KuznechikEncryption::fromHex(const QString &hexString)
     cleaned.replace("0x", "", Qt::CaseInsensitive);
     cleaned.replace("0X", "", Qt::CaseInsensitive);
     
-    return QByteArray::fromHex(cleaned.toLatin1());
+    const QByteArray digits = cleaned.toLatin1();
+    const auto isHexDigit = [](char digit) {
+        return (digit >= '0' && digit <= '9') || (digit >= 'a' && digit <= 'f') ||
+               (digit >= 'A' && digit <= 'F');
+    };
+    if (digits.size() % 2 != 0 || !std::all_of(digits.cbegin(), digits.cend(), isHexDigit)) {
+        return {};
+    }
+    return QByteArray::fromHex(digits);
 }
 
 QString KuznechikEncryption::formatHex(const QByteArray &data, const QString &originalFormat)
